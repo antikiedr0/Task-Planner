@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Skill(run)",
+      "Bash(uvicorn main:app --host 0.0.0.0 --port 8000)",
+      "Bash(curl -s http://localhost:8000/tasks/)",
+      "Bash(systemctl is-active *)",
+      "Bash(pg_isready)",
+      "Bash(sudo *)",
+      "Bash(psql *)",
+      "Bash(docker stop *)",
+      "Bash(docker rm *)",
+      "Bash(docker run *)"
+    ]
+  }
+}
